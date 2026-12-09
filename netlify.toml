@@ -1,0 +1,5 @@
+# EXIF-SCOPE is a plain static site (HTML, CSS and vanilla JS; libraries load
+# from CDNs). There is no build step: Netlify publishes the EXIF-SCOPE folder as-is.
+[build]
+  publish = "EXIF-SCOPE"
+  command = ""
